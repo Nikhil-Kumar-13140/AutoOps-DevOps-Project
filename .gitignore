@@ -1,0 +1,28 @@
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfvars.json
+
+# Sensitive files
+*.pem
+*.key
+
+# Ansible
+*.retry
+
+# Python virtual environments
+ansible-venv/
+venv/
+__pycache__/
+
+# Installation packages
+*.deb
+
+# Temporary and log files
+*.log
+*.tmp
+
