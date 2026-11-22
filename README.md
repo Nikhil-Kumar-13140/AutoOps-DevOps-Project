@@ -376,3 +376,20 @@ Expected HTTP response: `200 OK`.
 **Note:** Nagios performs checks according to its configured monitoring intervals. Recovery is not necessarily instantaneous.
 
 ## 12. Official Documentation
+
+## 13. Project Screenshots
+
+### 13.1 Nagios Monitoring Dashboard
+![Nagios Dashboard](docs/screenshots/01-nagios-dashboard.png)
+
+### 13.2 Nginx Service Monitoring
+![Nginx Services](docs/screenshots/02-autoops-nginx-services.png)
+
+### 13.3 Terraform and Docker Deployment
+![Terraform Docker Deployment](docs/screenshots/03-terraform-docker-deployment.png)
+
+### 13.4 Puppet Configuration Management
+![Puppet Configuration](docs/screenshots/04-puppet-configuration-management.png)
+
+### 13.5 Nagios Self-Healing Demonstration
+![Nagios Self Healing](docs/screenshots/05-nagios-self-healing.png)
